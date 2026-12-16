@@ -1,8 +1,8 @@
 import { Link } from "react-router-dom";
 
 const processingSteps = [
-  { number: "01", icon: "fa-building", title: "Découvrir le groupe", text: "Découvrez le groupe et ses domaines d’activité.", link: "/qui-sommes-nous" },
-  { number: "02", icon: "fa-users", title: "Découvrir nos cabinets", text: "Découvrez les cabinets qui composent notre groupe.", link: "/nos-cabinets" },
+  { number: "01", icon: "fa-building", title: "Découvrir la holding", text: "Découvrez la holding et ses domaines d’activité.", link: "/qui-sommes-nous" },
+  { number: "02", icon: "fa-users", title: "Découvrir nos cabinets", text: "Découvrez les cabinets qui composent notre holding.", link: "/nos-cabinets" },
   { number: "03", icon: "fa-graduation-cap", title: "Développer vos compétences", text: "Découvrez les futurs programmes de formation et de certification.", link: "/formations" },
   { number: "04", icon: "fa-comments", title: "Nous contacter", text: "Appelez le +224 628 21 69 75 ou écrivez à manager@experto-syllams.com.", link: "/contacts" },
 ];
@@ -24,7 +24,7 @@ export default function Processing() {
           </Link>
         </li>)}
       </ol>
-      <div className="parcours-footer"><p>Découvrez notre groupe, nos cabinets et nos futurs programmes.</p><Link className="btn-two" to="/qui-sommes-nous">Découvrir le groupe</Link></div>
+      <div className="parcours-footer"><p>Découvrez notre holding, nos cabinets et nos futurs programmes.</p><Link className="btn-two" to="/qui-sommes-nous">Découvrir la holding</Link></div>
     </div>
   </section>;
 }

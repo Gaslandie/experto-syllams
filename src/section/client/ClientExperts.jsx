@@ -57,7 +57,7 @@ function ClientFigures() {
     };
   }, []);
 
-  return <div className="client-about-figures" ref={figuresRef} aria-label="Le groupe en chiffres">
+  return <div className="client-about-figures" ref={figuresRef} aria-label="La holding en chiffres">
     {figures.map(([value, label]) => <div className="client-about-figure" key={label}>
       <span className="client-about-figure-value">
         <span className="client-about-figure-total">{value}</span>

@@ -22,7 +22,7 @@ export function AboutPage() {
 
 export function FirmsPage() {
   const logos = { panaudex: "panaudex.jpeg", "aces-guinea": "aces-guinea.png", noveo: "noveo.jpeg" };
-  return <Page title="Nos cabinets"><div className="client-page-copy"><h2>Un groupe de cabinets</h2><p>Découvrez les cabinets présentés par le Groupe Experto-Syllams. Leurs présentations seront complétées progressivement.</p><div className="client-firms-grid">{firms.map(([slug, name]) => <article className="client-firm" key={slug}>
+  return <Page title="Nos cabinets"><div className="client-page-copy"><h2>Une holding de cabinets</h2><p>Découvrez les cabinets présentés par la Holding Experto-Syllams. Leurs présentations seront complétées progressivement.</p><div className="client-firms-grid">{firms.map(([slug, name]) => <article className="client-firm" key={slug}>
     <div className="client-firm-logo">{logos[slug] ? <img src={`${import.meta.env.BASE_URL}images/${logos[slug]}`} alt={`Logo ${name}`} /> : <span>Logo à fournir</span>}</div>
     <div className="client-firm-content"><h3>{name}</h3><Link to={`/nos-cabinets/${slug}`}>Présentation à venir</Link></div>
   </article>)}</div></div></Page>;
@@ -40,7 +40,7 @@ export function ContactPage() {
 export function ReferencesPage({ category }) {
   const title = category === "nationales" ? "Références nationales" : category === "internationales" ? "Références internationales" : "Ils nous font confiance";
   const categories = category ? [category] : ["nationales", "internationales"];
-  return <Page title={title}><div className="client-page-copy"><h2>Nos références</h2><p>Les références nationales et internationales seront ajoutées après leur transmission et leur validation par le groupe.</p><div className="client-service-grid">{categories.map((item) => <article key={item}><h3>Références {item}</h3><p>À venir</p></article>)}</div></div></Page>;
+  return <Page title={title}><div className="client-page-copy"><h2>Nos références</h2><p>Les références nationales et internationales seront ajoutées après leur transmission et leur validation par la holding.</p><div className="client-service-grid">{categories.map((item) => <article key={item}><h3>Références {item}</h3><p>À venir</p></article>)}</div></div></Page>;
 }
 
 export function AffiliationsPage() {

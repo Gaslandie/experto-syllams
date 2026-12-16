@@ -6,7 +6,7 @@ import StrategyImage3 from '../../assets/images/strategy/strategy-info.png';
 const accordionData = [
     {
     title: "Audit et conseil",
-    content: "Découvrez les activités du groupe. Le détail des services sera confirmé par les cabinets.",
+    content: "Découvrez les activités de la holding. Le détail des services sera confirmé par les cabinets.",
   },
   {
     title: "Nos cabinets",
@@ -18,7 +18,7 @@ const accordionData = [
   },
   {
     title: "Affiliations et partenaires",
-    content: "Les affiliations et logos des partenaires seront ajoutés après confirmation par le groupe.",
+    content: "Les affiliations et logos des partenaires seront ajoutés après confirmation par la holding.",
   },
 ];
 

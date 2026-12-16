@@ -15,12 +15,12 @@ const testimonials = [
   {
     name: "TATIANA EBOT",
     role: "DG CIP",
-    text: "Toujours disponible pour m'aider à gérer ma société, je recommande le Groupe Experto-Syllams",
+    text: "Toujours disponible pour m'aider à gérer ma société, je recommande la Holding Experto-Syllams",
   },
   {
     name: "HENRY LIU",
     role: "DG Sous-Regional Star DTV Co",
-    text: "Le groupe Experto-Syllams est d'une grande aide, une expertise comme on aime en avoir ! Je recommande vivement ses services.",
+    text: "La Holding Experto-Syllams est d'une grande aide, une expertise comme on aime en avoir ! Je recommande vivement ses services.",
   },
 ];
 

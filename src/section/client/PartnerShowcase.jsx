@@ -8,7 +8,7 @@ export default function PartnerShowcase() {
         <h2 className="title" id="partner-showcase-title">Nos clients sont nos meilleures références</h2>
         <div className="partner-introduction-copy">
         <p>Cabinets d’audit ; Compagnies d’assurance, institutions de retraite ; Banques, Entreprises industrielles et commerciales ;<br />Fonds de capital investissement.</p>
-        <p>Ils ont fait confiance au Groupe Experto-Syllams pour les accompagner dans la résolution de problématiques aux enjeux importants.</p>
+        <p>Ils ont fait confiance à la Holding Experto-Syllams pour les accompagner dans la résolution de problématiques aux enjeux importants.</p>
         <p className="partner-invitation">Découvrez ici quelques-unes de nos références clients:</p>
         </div>
       </div>

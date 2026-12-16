@@ -18,7 +18,7 @@ function Construction() {
 function SiteRoutes() {
   const { pathname, hash, key } = useLocation();
   useEffect(() => {
-    document.title = `${pathname === "/" ? "Accueil" : pathname === "/qui-sommes-nous" ? "Qui sommes-nous ?" : pathname === "/references" ? "Nous font confiance" : pathname === "/references/nationales" ? "Nationaux" : pathname === "/references/internationales" ? "Internationales" : pathname === "/contacts" ? "Contacts" : "En construction"} | GROUPE EXPERTO-SYLLAMS`;
+    document.title = `${pathname === "/" ? "Accueil" : pathname === "/qui-sommes-nous" ? "Qui sommes-nous ?" : pathname === "/references" ? "Nous font confiance" : pathname === "/references/nationales" ? "Nationaux" : pathname === "/references/internationales" ? "Internationales" : pathname === "/contacts" ? "Contacts" : "En construction"} | HOLDING EXPERTO-SYLLAMS`;
     document.body.classList.remove("mobile-menu-visible");
     let targetId = "";
     try {

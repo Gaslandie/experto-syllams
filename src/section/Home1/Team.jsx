@@ -10,7 +10,7 @@ function Team() {
       <div className="container">
         <div className="sec-title center mb-50">
           <h6 className="sub-title">Notre équipe</h6>
-          <h2 className="title">Découvrez les personnes derrière <br /> notre groupe — bientôt disponible</h2>
+          <h2 className="title">Découvrez les personnes derrière <br /> notre holding — bientôt disponible</h2>
         </div>
         <div className="row g-4">
           {[0, 1, 2, 3].map((slot) => (

@@ -14,11 +14,11 @@ import BannerShapeImage2 from '../../assets/images/shape/banner-shape.png';
 const slides = [
   {
     Image: BannerImage1,
-    subtitle: "GROUPE EXPERTO-SYLLAMS",
-    title: "Un groupe de cabinets, <span>une même ambition</span> pour vos projets",
+    subtitle: "HOLDING EXPERTO-SYLLAMS",
+    title: "Une holding de cabinets, <span>une même ambition</span> pour vos projets",
     buttonText: "Découvrir nos cabinets",
     link: "/nos-cabinets",
-    text: "Des expertises complémentaires réunies au sein d’un même groupe.",
+    text: "Des expertises complémentaires réunies au sein d’une même holding.",
   },
   {
     Image: BannerImage2,
@@ -26,7 +26,7 @@ const slides = [
     title: "Une expertise <span>à vos côtés</span> pour avancer",
     buttonText: "Nos activités",
     link: "/nos-services",
-    text: "Découvrez les activités d’audit et de conseil des cabinets du groupe.",
+    text: "Découvrez les activités d’audit et de conseil des cabinets de la holding.",
   },
   {
     Image: BannerImage3,

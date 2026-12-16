@@ -2,10 +2,10 @@ import { useEffect, useState } from 'react';
 import { Link } from "react-router-dom";
 import NavLinks from '../NavLinks';
 import MobileMenu from '../MobileMenu';
-const MainLogo = `${import.meta.env.BASE_URL}images/experto-syllams-blue.webp`;
-const DarkLogo = `${import.meta.env.BASE_URL}images/experto-syllams-blue.webp`;
-const StickyLogo = `${import.meta.env.BASE_URL}images/experto-syllams-blue.webp`;
-const MobileLogo = `${import.meta.env.BASE_URL}images/experto-syllams-blue.webp`;
+const MainLogo = `${import.meta.env.BASE_URL}images/holding-experto-syllams.webp`;
+const DarkLogo = `${import.meta.env.BASE_URL}images/holding-experto-syllams.webp`;
+const StickyLogo = `${import.meta.env.BASE_URL}images/holding-experto-syllams.webp`;
+const MobileLogo = `${import.meta.env.BASE_URL}images/holding-experto-syllams.webp`;
 
 const Header = ({ handleOpen, handleRemove, searchToggle, handleToggle, scroll }) => {
     const [isDarkMode, setIsDarkMode] = useState(false);
@@ -31,7 +31,7 @@ const Header = ({ handleOpen, handleRemove, searchToggle, handleToggle, scroll }
                 <div className="logo-box">
                     <div className="logo">
                         <Link to="/">
-                            <img src={isDarkMode ? DarkLogo : MainLogo} alt="Groupe Experto-Syllams" title="GROUPE EXPERTO-SYLLAMS" fetchPriority="high" style={{ width: 220, height: 60, objectFit: "contain", backgroundColor: "white" }}/>
+                            <img src={isDarkMode ? DarkLogo : MainLogo} alt="Holding Experto-Syllams" title="HOLDING EXPERTO-SYLLAMS" fetchPriority="high" style={{ width: 220, height: 60, objectFit: "contain", backgroundColor: "white" }}/>
                         </Link>
                     </div>
                 </div>
@@ -62,7 +62,7 @@ const Header = ({ handleOpen, handleRemove, searchToggle, handleToggle, scroll }
                 <div className="menu-backdrop" onClick={handleRemove} />
                 <nav className="menu-box">
                     <div className="upper-box">
-                    <div className="nav-logo"><Link to="/"><img src={MobileLogo} alt="Groupe Experto-Syllams" style={{ width: 200, height: 55, objectFit: "contain", backgroundColor: "white" }}/></Link></div>
+                    <div className="nav-logo"><Link to="/"><img src={MobileLogo} alt="Holding Experto-Syllams" style={{ width: 200, height: 55, objectFit: "contain", backgroundColor: "white" }}/></Link></div>
                     <div className="close-btn" onClick={handleRemove}><i className="icon fa fa-times"/></div>
                     </div>
                 <ul className="navigation clearfix d-block d-lg-none">
@@ -70,7 +70,7 @@ const Header = ({ handleOpen, handleRemove, searchToggle, handleToggle, scroll }
                 </ul>
                 <div className="content-box d-none d-lg-block">
                     <h4 className="title">À propos</h4>
-                    <p className="text">Le GROUPE EXPERTO-SYLLAMS réunit des cabinets en audit, conseil et formation.</p>
+                    <p className="text">La HOLDING EXPERTO-SYLLAMS réunit des cabinets en audit, conseil et formation.</p>
                 </div>
                     <ul className="contact-list-one">
                     <li>
@@ -130,7 +130,7 @@ const Header = ({ handleOpen, handleRemove, searchToggle, handleToggle, scroll }
                     <div className="inner-container">
                     <div className="logo">
                         <Link to="/">
-                            <img src={isDarkMode ? DarkLogo : StickyLogo} alt="Groupe Experto-Syllams" style={{ width: 200, height: 48, maxHeight: 48, objectFit: "contain", backgroundColor: "white" }}/>
+                            <img src={isDarkMode ? DarkLogo : StickyLogo} alt="Holding Experto-Syllams" style={{ width: 200, height: 48, maxHeight: 48, objectFit: "contain", backgroundColor: "white" }}/>
                         </Link>
                     </div>
                     <div className="nav-outer">

@@ -36,6 +36,6 @@ export default function ClientPurpose() {
         <p>{text}</p>
       </li>)}
     </ol>
-    <p className="group-purpose-statement">Groupe Experto-Syllams : être le partenaire stratégique de votre performance</p>
+    <p className="group-purpose-statement">Holding Experto-Syllams : être le partenaire stratégique de votre performance</p>
   </section>;
 }

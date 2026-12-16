@@ -16,7 +16,7 @@ const markedValues = new Set(phrases.slice(4, 8));
 
 export default function ValuesTicker() {
   const [paused, setPaused] = useState(false);
-  return <section className="values-ticker" aria-label="Les valeurs du groupe">
+  return <section className="values-ticker" aria-label="Les valeurs de la holding">
     <div className={`values-ticker-track ${paused ? "is-paused" : ""}`}>
       {[0, 1].map((copy) => <div className="values-ticker-items" key={copy} aria-hidden={copy === 1 ? true : undefined}>
         {phrases.map((phrase) => <span key={phrase} className={phrase === "Nos Valeurs pour y arriver :" ? "values-ticker-heading" : undefined}>{markedValues.has(phrase) && <i className="value-diamond" aria-hidden="true">❖</i>}{phrase}</span>)}

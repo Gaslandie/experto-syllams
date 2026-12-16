@@ -6,12 +6,12 @@ import FaqsImage2 from '../../assets/images/shape/faq-map.png';
 
 const accordionData = [
   {
-    title: "Quels cabinets composent le groupe ?",
-    content: "Le groupe réunit PANAUDEX, SYLLAMS EXPERTISE, PANAUDIT, ACES-GUINEA, LIFE-PARTNERS et NOVEO BJ & GN.",
+    title: "Quels cabinets composent la holding ?",
+    content: "La holding réunit PANAUDEX, SYLLAMS EXPERTISE, PANAUDIT, ACES-GUINEA, LIFE-PARTNERS et NOVEO BJ & GN.",
   },
   {
-    title: "Quels sont les domaines d’activité du groupe ?",
-    content: "Le groupe présente ses activités d’audit, de conseil et de formation. Le détail des services sera confirmé par chaque cabinet.",
+    title: "Quels sont les domaines d’activité de la holding ?",
+    content: "La holding présente ses activités d’audit, de conseil et de formation. Le détail des services sera confirmé par chaque cabinet.",
   },
   {
     title: "Quand ouvriront les inscriptions aux formations ?",
@@ -22,8 +22,8 @@ const accordionData = [
     content: "Les liens vers les sites des cabinets seront ajoutés après confirmation de leurs adresses.",
   },
   {
-    title: "Comment contacter le groupe ?",
-    content: "Appelez le +224 628 21 69 75 ou écrivez à manager@experto-syllams.com. Le groupe est situé en Guinée, à Conakry.",
+    title: "Comment contacter la holding ?",
+    content: "Appelez le +224 628 21 69 75 ou écrivez à manager@experto-syllams.com. La holding est située en Guinée, à Conakry.",
   },
 ];
 
@@ -83,7 +83,7 @@ function Faqs() {
                   <h6 className="sub-title wow fadeInUp">FAQ</h6>
                   <h2 className="title text-white wow splt-txt">Questions fréquentes</h2>
                   <p className="text text-white wow fadeInUp">
-                    Découvrez le GROUPE EXPERTO-SYLLAMS, ses cabinets et ses futurs programmes de formation.
+                    Découvrez la HOLDING EXPERTO-SYLLAMS, ses cabinets et ses futurs programmes de formation.
                   </p>
                   <Link className="btn-one-light border-0 wow fadeInUp rounded-0 mt-50" to="/contacts">
                     Nous contacter

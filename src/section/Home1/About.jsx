@@ -33,9 +33,9 @@ function About() {
               <div className="content-box">
                 <div className="sec-title">
                   <h6 className="sub-title">QUI SOMMES-NOUS</h6>
-                  <h2 className="title">Un groupe de cabinets, une vision commune pour vos projets</h2>
+                  <h2 className="title">Une holding de cabinets, une vision commune pour vos projets</h2>
                   <p className="text group-firms">
-                    Le GROUPE EXPERTO-SYLLAMS réunit <strong>PANAUDEX</strong>, <strong>SYLLAMS EXPERTISE</strong>, <strong>PANAUDIT</strong>, <strong>ACES-GUINEA</strong>, <strong>LIFE-PARTNERS</strong> et <strong>NOVEO BJ &amp; GN</strong>.
+                    La HOLDING EXPERTO-SYLLAMS réunit <strong>PANAUDEX</strong>, <strong>SYLLAMS EXPERTISE</strong>, <strong>PANAUDIT</strong>, <strong>ACES-GUINEA</strong>, <strong>LIFE-PARTNERS</strong> et <strong>NOVEO BJ &amp; GN</strong>.
                   </p>
                 </div>
 
@@ -45,7 +45,7 @@ function About() {
                       <div className="icon" aria-hidden="true"><i className="fa-solid fa-clipboard-check" /></div>
                       <div className="content">
                         <h4 className="title">Audit et conseil</h4>
-                        <p className="text">Découvrez les activités d’audit et de conseil du groupe. Le détail des services sera confirmé par chaque cabinet.</p>
+                        <p className="text">Découvrez les activités d’audit et de conseil de la holding. Le détail des services sera confirmé par chaque cabinet.</p>
                       </div>
                     </div>
                   </div>

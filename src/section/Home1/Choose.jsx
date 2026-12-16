@@ -7,22 +7,22 @@ import ChooseImage1 from '../../assets/images/experto/professionnel.webp';
 import CounterUp from '../../lib/CounterUp';
 
 const progressData = [
-  { value: 100, percent: 6, title: "Cabinets du groupe" },
+  { value: 100, percent: 6, title: "Cabinets de la holding" },
   { value: 100, percent: 3, title: "Domaines d’activité" },
 ];
 
 const tabData = {
   about: {
     title: "À propos",
-    content: "Un groupe de cabinets à taille humaine, disponible et proche de ses clients. Découvrez nos activités d’audit, de conseil et de formation.",
+    content: "Une holding de cabinets à taille humaine, disponible et proche de ses clients. Découvrez nos activités d’audit, de conseil et de formation.",
   },
   mission: {
     title: "Notre mission",
-    content: "Mission provisoire : réunir des expertises complémentaires pour accompagner les organisations et le développement professionnel. À valider par le groupe.",
+    content: "Mission provisoire : réunir des expertises complémentaires pour accompagner les organisations et le développement professionnel. À valider par la holding.",
   },
   vision: {
     title: "Notre vision",
-    content: "Vision provisoire : créer des liens durables entre expertise professionnelle et développement des compétences. À valider par le groupe.",
+    content: "Vision provisoire : créer des liens durables entre expertise professionnelle et développement des compétences. À valider par la holding.",
   },
 };
 

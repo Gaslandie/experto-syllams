@@ -1,9 +1,9 @@
 export default function ClientIntro() {
   return <div className="group-introduction">
-    <p className="group-introduction-label">Vous &amp; Notre Groupe</p>
+    <p className="group-introduction-label">Vous &amp; Notre Holding</p>
     <h2 id="client-group-title">Des cabinets Internationales à taille humaine, digitalisé et disponible</h2>
     <div className="group-introduction-copy">
-      <p>Le Groupe Experto-Syllams accompagne dirigeants d'entreprise et particuliers dans la gestion de leur comptabilité, avec des outils dématérialisés qui simplifient le quotidien : factures scannées depuis votre smartphone, déclarations fiscales suivies en ligne, échanges facilités avec votre expert-comptable.</p>
+      <p>La Holding Experto-Syllams accompagne dirigeants d'entreprise et particuliers dans la gestion de leur comptabilité, avec des outils dématérialisés qui simplifient le quotidien : factures scannées depuis votre smartphone, déclarations fiscales suivies en ligne, échanges facilités avec votre expert-comptable.</p>
       <p>Mais derrière les outils, il y a avant tout des interlocuteurs dédiés. experts-comptables et financiers , qui vous écoutent, vous comprennent puis vous conseille et vous guide à chaque étape de votre projet, en s'adaptant à votre organisation et à vos objectifs.</p>
     </div>
     <div className="group-introduction-cards">
