@@ -6,7 +6,6 @@ import ClientAbout from "./ClientAbout";
 import ClientContactDetails from "./ClientContactDetails";
 import ClientContactMap from "./ClientContactMap";
 import { clientServices } from "./ClientServices";
-import { firms } from "../../components/NavLinks";
 
 function Page({ title, children, hideBreadcrumb = false }) {
   return <div className="page-wrapper"><Layout><PageTitle pageName={title} hideBreadcrumb={hideBreadcrumb} /><main className="client-page"><div className="container">{children}</div></main></Layout></div>;
@@ -18,14 +17,6 @@ export function AboutPage() {
       <ClientAbout />
     </div>
   </Page>;
-}
-
-export function FirmsPage() {
-  const logos = { panaudex: "panaudex.jpeg", "aces-guinea": "aces-guinea.png", noveo: "noveo.jpeg" };
-  return <Page title="Nos cabinets"><div className="client-page-copy"><h2>Une holding de cabinets</h2><p>Découvrez les cabinets présentés par la Holding Experto-Syllams. Leurs présentations seront complétées progressivement.</p><div className="client-firms-grid">{firms.map(([slug, name]) => <article className="client-firm" key={slug}>
-    <div className="client-firm-logo">{logos[slug] ? <img src={`${import.meta.env.BASE_URL}images/${logos[slug]}`} alt={`Logo ${name}`} /> : <span>Logo à fournir</span>}</div>
-    <div className="client-firm-content"><h3>{name}</h3><Link to={`/nos-cabinets/${slug}`}>Présentation à venir</Link></div>
-  </article>)}</div></div></Page>;
 }
 
 export function ServicesPage() {

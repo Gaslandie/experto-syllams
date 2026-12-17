@@ -1,13 +1,5 @@
 import { Link } from "react-router-dom";
-
-export const firms = [
-  ["aces-guinea", "ACES-GUINEA"],
-  ["life-partners", "LIFE-PARTNERS"],
-  ["panaudex", "PANAUDEX"],
-  ["noveo", "NOVEO BJ & GN"],
-  ["syllams-expertise", "SYLLAMS EXPERTISE"],
-  ["panaudit", "PANAUDIT"],
-];
+import { firms } from "../section/client/firms";
 
 export const navigation = [
   { title: "Accueil", to: "/" },
@@ -16,7 +8,7 @@ export const navigation = [
     { title: "Formations", to: "/formations" },
     { title: "Audits & expertise", to: "/audits-expertise" },
   ] },
-  { title: "Nos cabinets", to: "/nos-cabinets", children: firms.map(([slug, title]) => ({ title, to: `/nos-cabinets/${slug}` })) },
+  { title: "Nos cabinets", to: "/nos-cabinets", children: firms },
   { title: "Contacts", to: "/contacts", children: [
     { title: "Email", to: "mailto:manager@experto-syllams.com", external: true },
     { title: "WhatsApp", to: "https://wa.me/224628216975", external: true },

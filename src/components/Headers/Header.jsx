@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { Link } from "react-router-dom";
 import NavLinks from '../NavLinks';
 import MobileMenu from '../MobileMenu';
@@ -9,6 +9,17 @@ const MobileLogo = `${import.meta.env.BASE_URL}images/holding-experto-syllams.we
 
 const Header = ({ handleOpen, handleRemove, searchToggle, handleToggle, scroll }) => {
     const [isDarkMode, setIsDarkMode] = useState(false);
+    const menuTrigger = useRef(null);
+    const closeButton = useRef(null);
+    const openMenu = (event) => {
+        menuTrigger.current = event.currentTarget;
+        handleOpen();
+        closeButton.current?.focus({ preventScroll: true });
+    };
+    const closeMenu = () => {
+        handleRemove();
+        menuTrigger.current?.focus({ preventScroll: true });
+    };
         useEffect(() => {
             const checkDarkMode = () => {
             const hasDarkClass = document.body.classList.contains('dark-mode');
@@ -52,18 +63,18 @@ const Header = ({ handleOpen, handleRemove, searchToggle, handleToggle, scroll }
                         </div>
                         </div>
                     </div>
-                    <div className="mobile-nav-toggler d-block d-lg-none" onClick={handleOpen}><i className="icon lnr-icon-bars"/></div>
+                    <button type="button" className="mobile-nav-toggler d-block d-lg-none" aria-label="Ouvrir le menu" onClick={openMenu}><i className="icon lnr-icon-bars" aria-hidden="true"/></button>
                     {/* Mobile Nav toggler */}
                 </div>
             </div>
             <div className="auto-container">
                 {/* Mobile Menu */}
-                <div className="mobile-menu">
-                <div className="menu-backdrop" onClick={handleRemove} />
+                <div className="mobile-menu" onKeyDown={event => { if (event.key === 'Escape') closeMenu(); }}>
+                <div className="menu-backdrop" onClick={closeMenu} />
                 <nav className="menu-box">
                     <div className="upper-box">
                     <div className="nav-logo"><Link to="/"><img src={MobileLogo} alt="Holding Experto-Syllams" style={{ width: 200, height: 55, objectFit: "contain", backgroundColor: "white" }}/></Link></div>
-                    <div className="close-btn" onClick={handleRemove}><i className="icon fa fa-times"/></div>
+                    <button ref={closeButton} type="button" className="close-btn" aria-label="Fermer le menu" onClick={closeMenu}><i className="icon fa fa-times" aria-hidden="true"/></button>
                     </div>
                 <ul className="navigation clearfix d-block d-lg-none">
                     <MobileMenu/>
@@ -140,7 +151,7 @@ const Header = ({ handleOpen, handleRemove, searchToggle, handleToggle, scroll }
                         </div>
                         </nav>
                         {/* <!--Mobile Navigation Toggler--> */}
-                        <div className="mobile-nav-toggler" onClick={handleOpen}><span className="icon lnr-icon-bars"></span></div>
+                        <button type="button" className="mobile-nav-toggler" aria-label="Ouvrir le menu" onClick={openMenu}><span className="icon lnr-icon-bars" aria-hidden="true"></span></button>
                     </div>
                     </div>
                 </div>
