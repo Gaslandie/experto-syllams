@@ -68,7 +68,7 @@ function Service() {
 
             <SwiperSlide className="swiper-slide">
               <div className="service-block">
-                <Link className="arry-btn" to="/nos-services" aria-label="Découvrir les services d’audit"><i className="fa-regular fa-arrow-up-right"></i></Link>
+                <Link className="arry-btn" to="/nos-services#audit" aria-label="Découvrir les services d’audit"><i className="fa-regular fa-arrow-up-right"></i></Link>
                 <div className="content-box">
                   <div className="icon">
                     <svg width="84" height="85" viewBox="0 0 84 85" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -85,7 +85,7 @@ function Service() {
                   </figure>
                   <div className="content">
                     <span className="number">01</span>
-                    <h4 className="title"><Link to="/nos-services">Audit</Link></h4>
+                    <h4 className="title"><Link to="/nos-services#audit">Audit</Link></h4>
                     <p className="text">Découvrez nos activités d’audit et les cabinets qui les portent.</p>
                   </div>
                 </div>
@@ -100,7 +100,7 @@ function Service() {
 
             <SwiperSlide className="swiper-slide">
               <div className="service-block">
-                <Link className="arry-btn" to="/nos-services" aria-label="Découvrir les services de conseil"><i className="fa-regular fa-arrow-up-right"></i></Link>
+                <Link className="arry-btn" to="/nos-services#conseil" aria-label="Découvrir les services de conseil"><i className="fa-regular fa-arrow-up-right"></i></Link>
                 <div className="content-box">
                   <div className="icon">
                     <svg width="92" height="93" viewBox="0 0 92 93" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -129,7 +129,7 @@ function Service() {
                   </figure>
                   <div className="content">
                     <span className="number">02</span>
-                    <h4 className="title"><Link to="/nos-services">Conseil</Link></h4>
+                    <h4 className="title"><Link to="/nos-services#conseil">Conseil</Link></h4>
                     <p className="text">Découvrez nos activités de conseil et nos cabinets spécialisés.</p>
                   </div>
                 </div>
@@ -174,7 +174,7 @@ function Service() {
 
 <SwiperSlide className="swiper-slide">
               <div className="service-block">
-                <Link className="arry-btn" to="/nos-services" aria-label="Découvrir les services d’audit"><i className="fa-regular fa-arrow-up-right"></i></Link>
+                <Link className="arry-btn" to="/nos-services#audit" aria-label="Découvrir les services d’audit"><i className="fa-regular fa-arrow-up-right"></i></Link>
                 <div className="content-box">
                   <div className="icon">
                     <svg width="84" height="85" viewBox="0 0 84 85" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -191,7 +191,7 @@ function Service() {
                   </figure>
                   <div className="content">
                     <span className="number">01</span>
-                    <h4 className="title"><Link to="/nos-services">Audit</Link></h4>
+                    <h4 className="title"><Link to="/nos-services#audit">Audit</Link></h4>
                     <p className="text">Découvrez nos activités d’audit et les cabinets qui les portent.</p>
                   </div>
                 </div>
@@ -205,7 +205,7 @@ function Service() {
             </SwiperSlide>
 <SwiperSlide className="swiper-slide">
               <div className="service-block">
-                <Link className="arry-btn" to="/nos-services" aria-label="Découvrir les services de conseil"><i className="fa-regular fa-arrow-up-right"></i></Link>
+                <Link className="arry-btn" to="/nos-services#conseil" aria-label="Découvrir les services de conseil"><i className="fa-regular fa-arrow-up-right"></i></Link>
                 <div className="content-box">
                   <div className="icon">
                     <svg width="92" height="93" viewBox="0 0 92 93" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -234,7 +234,7 @@ function Service() {
                   </figure>
                   <div className="content">
                     <span className="number">02</span>
-                    <h4 className="title"><Link to="/nos-services">Conseil</Link></h4>
+                    <h4 className="title"><Link to="/nos-services#conseil">Conseil</Link></h4>
                     <p className="text">Découvrez nos activités de conseil et nos cabinets spécialisés.</p>
                   </div>
                 </div>

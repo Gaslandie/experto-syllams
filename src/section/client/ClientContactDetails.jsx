@@ -1,7 +1,6 @@
 import { useState } from 'react';
+import { contactAddress, contactEmail, contactPhones } from './holdingContact';
 import '../../assets/css/experto-contact.css';
-
-const contactEmail = 'manager@experto-syllams.com';
 
 const socialNetworks = [
   ['Facebook', 'fa-facebook-f'],
@@ -44,9 +43,9 @@ export default function ClientContactDetails() {
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M12 21s7-5.4 7-11a7 7 0 1 0-14 0c0 5.6 7 11 7 11Z" /><circle cx="12" cy="10" r="2.6" /></svg>
               </span>
               <address className="client-contact-details-text">
-                4ème étage, Immeuble Archevêché<br />
-                – Almamya / Kaloum<br />
-                Conakry, Rép. de Guinée
+                {contactAddress.building}<br />
+                – {contactAddress.district}<br />
+                {contactAddress.city}
               </address>
             </li>
             <li>
@@ -54,8 +53,7 @@ export default function ClientContactDetails() {
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M7 3h3l1.6 4-2.1 1.4a11.6 11.6 0 0 0 6.1 6.1L17 12.4 21 14v3a2.6 2.6 0 0 1-2.9 2.6C11.3 18.9 5.1 12.7 4.4 5.9A2.6 2.6 0 0 1 7 3Z" /></svg>
               </span>
               <div className="client-contact-details-text">
-                <a href="tel:+224628216975">+224 628 21 69 75</a>
-                <a href="tel:+2290197590310">+229 01 97 59 03 10</a>
+                {contactPhones.map(({ number, label }) => <a key={number} href={`tel:${number}`}>{label}</a>)}
               </div>
             </li>
             <li>

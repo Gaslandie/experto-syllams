@@ -1,5 +1,5 @@
 import { useEffect } from "react";
-import { BrowserRouter, Link, Route, Routes, useLocation } from "react-router-dom";
+import { BrowserRouter, Link, Navigate, Route, Routes, useLocation } from "react-router-dom";
 import Home1 from "./pages/index";
 import ClientTrustPage from "./section/client/ClientTrustPage";
 import ClientAffiliationsPage from "./section/client/ClientAffiliationsPage";
@@ -7,8 +7,13 @@ import Layout from "./layouts/Layout";
 import { AboutPage, ContactPage } from "./section/client/ClientPages";
 import { firms } from "./section/client/firms";
 import { FirmsPage, FirmPage } from "./section/client/ClientFirms";
+import { TrainingPage, ServicesPage } from "./section/client/OfferPages";
+import { courses, trainingLinks } from "./section/client/training";
 
 const pageTitles = new Map([
+  ["/nos-services", "Nos services"],
+  ...trainingLinks.map(page => [page.to, page.title]),
+  ...courses.map(course => [course.to, course.name]),
   ["/", "Accueil"],
   ["/qui-sommes-nous", "Qui sommes-nous ?"],
   ["/nos-cabinets", "Nos cabinets"],
@@ -51,6 +56,10 @@ function SiteRoutes() {
   return <Routes>
     <Route path="/" element={<Home1 />} />
     <Route path="/qui-sommes-nous" element={<AboutPage />} />
+    <Route path="/nos-services" element={<ServicesPage />} />
+    <Route path="/audits-expertise" element={<Navigate to="/nos-services#audit" replace />} />
+    {trainingLinks.map(page => <Route key={page.to} path={page.to} element={<TrainingPage page={page} />} />)}
+    {courses.map(course => <Route key={course.to} path={course.to} element={<TrainingPage key={course.to} course={course} />} />)}
     <Route path="/nos-cabinets" element={<FirmsPage />} />
     {firms.map(firm => <Route key={firm.slug} path={firm.to} element={<FirmPage key={firm.slug} firm={firm} />} />)}
     <Route path="/references" element={<ClientTrustPage />} />

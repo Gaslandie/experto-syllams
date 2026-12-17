@@ -78,7 +78,7 @@
   .header-style-one .main-box .mobile-nav-toggler,
   .header-style-one .sticky-header .mobile-nav-toggler { display: none !important; }
 }
-/* Keep all six links on medium desktop widths, in both header states. */
+/* Keep all links on medium desktop widths, in both header states. */
 @media (min-width: 1200px) and (max-width: 1399.98px) {
   .header-style-one .main-box,
   .header-style-one .sticky-header .auto-container { padding-inline: 24px; }

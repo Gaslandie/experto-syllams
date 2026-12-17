@@ -5,7 +5,6 @@ import PartnerShowcase from "./PartnerShowcase";
 import ClientAbout from "./ClientAbout";
 import ClientContactDetails from "./ClientContactDetails";
 import ClientContactMap from "./ClientContactMap";
-import { clientServices } from "./ClientServices";
 
 function Page({ title, children, hideBreadcrumb = false }) {
   return <div className="page-wrapper"><Layout><PageTitle pageName={title} hideBreadcrumb={hideBreadcrumb} /><main className="client-page"><div className="container">{children}</div></main></Layout></div>;
@@ -17,11 +16,6 @@ export function AboutPage() {
       <ClientAbout />
     </div>
   </Page>;
-}
-
-export function ServicesPage() {
-  const items = clientServices;
-  return <Page title="Nos services"><div className="client-page-copy"><h2>Nos domaines d’intervention</h2><p>Une expertise complète à votre disposition.</p><div className="client-service-grid">{items.map(([title, description]) => <article key={title}><h3>{title}</h3><p>{description}</p></article>)}</div><Link className="btn-two" to="/contacts">Nous contacter</Link></div></Page>;
 }
 
 export function ContactPage() {

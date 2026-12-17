@@ -7,4 +7,6 @@ import "./assets/css/style-dark.css";
 import "./assets/css/experto-adjustments.css";
 import "./assets/css/experto-home.css";
 import "./assets/css/experto-readability.css";
+import "./assets/css/experto-offer-menu.css";
+import "./assets/css/experto-offers.css";
 ReactDOM.createRoot(document.getElementById("root")).render(<React.StrictMode><App /></React.StrictMode>);
