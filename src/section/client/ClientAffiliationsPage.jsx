@@ -120,15 +120,11 @@ function AffiliationRow({ id, title, items }) {
 
 export default function ClientAffiliationsPage({ category }) {
   const international = category === "internationales";
-  const title = international ? "Internationales" : "Nationaux";
   const rows = international ? affiliations.internationales : [{ id: "nationaux", items: affiliations.nationales }];
 
   return <div className="page-wrapper"><Layout>
     <main className="client-affiliations-page experto-home-content">
       <div className="container">
-        {!international && <div className="affiliations-page-heading">
-          <h1>{title}</h1>
-        </div>}
         {international && <AutoScroller id="affiliations-motto" label={affiliations.tagline} speed={30} className="affiliations-motto">
           {() => <span>{affiliations.tagline}</span>}
         </AutoScroller>}
