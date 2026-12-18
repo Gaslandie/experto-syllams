@@ -1,5 +1,3 @@
-import { trainingLinks } from "./training";
-
 // The four descriptions also appear on the home page.
 export const clientServices = [
   ["Comptabilité", "Notre cabinet dématérialisé vous propose des solutions en ligne pour une comptabilité accessible. Scannez vos factures à l'aide de votre smartphone et laissez-vous guider par nos outils."],
@@ -15,4 +13,4 @@ export const services = [
   ...clientServices,
 ].map(([title, description], index) => ({ title, description, to: `/nos-services#${paths[index]}` }));
 
-export const serviceLinks = [trainingLinks[0], ...services];
+export const otherEntities = { title: "Nos autres entités", to: "/nos-autres-entites" };

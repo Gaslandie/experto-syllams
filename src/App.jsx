@@ -8,10 +8,12 @@ import { AboutPage, ContactPage } from "./section/client/ClientPages";
 import { firms } from "./section/client/firms";
 import { FirmsPage, FirmPage } from "./section/client/ClientFirms";
 import { TrainingPage, ServicesPage } from "./section/client/OfferPages";
+import { otherEntities } from "./section/client/services";
 import { courses, trainingLinks } from "./section/client/training";
 
 const pageTitles = new Map([
   ["/nos-services", "Nos services"],
+  [otherEntities.to, otherEntities.title],
   ...trainingLinks.map(page => [page.to, page.title]),
   ...courses.map(course => [course.to, course.name]),
   ["/", "Accueil"],
@@ -57,6 +59,7 @@ function SiteRoutes() {
     <Route path="/" element={<Home1 />} />
     <Route path="/qui-sommes-nous" element={<AboutPage />} />
     <Route path="/nos-services" element={<ServicesPage />} />
+    <Route path={otherEntities.to} element={<Construction />} />
     <Route path="/audits-expertise" element={<Navigate to="/nos-services#audit" replace />} />
     {trainingLinks.map(page => <Route key={page.to} path={page.to} element={<TrainingPage page={page} />} />)}
     {courses.map(course => <Route key={course.to} path={course.to} element={<TrainingPage key={course.to} course={course} />} />)}

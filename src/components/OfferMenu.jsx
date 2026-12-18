@@ -6,36 +6,27 @@ export function Arrow({ back = false }) {
   </svg>;
 }
 
-export function MenuLink({ item, shortcut = false, onClick }) {
-  const label = <>
-    <span>{item.title}{item.detail && <small>{item.detail}</small>}</span>
-    {!shortcut && <Arrow />}
-  </>;
-  return item.external
-    ? <a href={item.to} onClick={onClick}>{label}</a>
-    : <Link to={item.to} onClick={onClick}>{label}</Link>;
-}
+export default function OfferMenu({ menu, id, className, onNavigate, onClose }) {
+  const links = menu.children.map(item => <li key={item.to}>
+    {item.external
+      ? <a href={item.to} onClick={onNavigate}>{item.title}</a>
+      : <Link to={item.to} onClick={onNavigate}>{item.title}</Link>}
+  </li>);
 
-export default function OfferMenu({ id, item, onClose }) {
+  if (!menu.intro) return <ul id={id} className={className}>{links}</ul>;
+
   return <div id={id} className="offer-menu">
     <div className="offer-columns">
       <div className="offer-intro">
-        <strong>{item.title}</strong>
-        <p>{item.intro}</p>
-        {item.action && <Link className="offer-explore" to={item.to}>{item.action}</Link>}
+        <strong>{menu.title}</strong>
+        <p>{menu.intro}</p>
       </div>
-      <div className="offer-choices">
-        {item.children.map(link => <MenuLink key={link.to} item={link} />)}
-      </div>
-      <div className="offer-shortcuts">
-        <span className="offer-label">{item.shortcutTitle ?? "Liens utiles"}</span>
-        {item.shortcuts.map(link => <MenuLink key={link.to} item={link} shortcut />)}
-      </div>
+      <ul className="offer-choices">{links}</ul>
     </div>
-    <button type="button" className="offer-collapse" aria-label={`Replier le menu ${item.title}`} onClick={onClose}>
+    {onClose && <button type="button" className="offer-collapse" aria-label={`Replier le menu ${menu.title}`} onClick={onClose}>
       <svg aria-hidden="true" width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" strokeWidth="2">
         <path d="m3.5 12 5.5-5.5 5.5 5.5" />
       </svg>
-    </button>
+    </button>}
   </div>;
 }

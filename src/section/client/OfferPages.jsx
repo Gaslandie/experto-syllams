@@ -4,7 +4,7 @@ import Layout from "../../layouts/Layout";
 import { Arrow } from "../../components/OfferMenu";
 import trainingPhoto from "../../assets/images/experto/formation.webp";
 import servicesPhoto from "../../assets/images/experto/collegues.webp";
-import { services, serviceLinks } from "./services";
+import { services } from "./services";
 import { catalogue, courses, normalize, trainingLinks } from "./training";
 import TrainingRequest from "./TrainingRequest";
 
@@ -32,7 +32,7 @@ export function ServicesPage() {
       <div className="offer-inner offer-content">
         <div className="offer-split">
           <nav className="offer-side" aria-label="Domaines d’intervention">
-            {serviceLinks.map(item => <Link key={item.to} to={item.to}
+            {services.map(item => <Link key={item.to} to={item.to}
               aria-current={item === active ? "page" : undefined}>{item.title}<Arrow /></Link>)}
           </nav>
           <article tabIndex={-1} id={active.to.split("#")[1]} className="offer-description">

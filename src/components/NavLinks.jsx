@@ -1,56 +1,55 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { firms } from "../section/client/firms";
 import { contactEmail, contactPhones } from "../section/client/holdingContact";
-import { serviceLinks } from "../section/client/services";
+import { otherEntities } from "../section/client/services";
+import { trainingLinks } from "../section/client/training";
 import OfferMenu from "./OfferMenu";
 
-const about = { title: "Qui sommes-nous", to: "/qui-sommes-nous" };
 const services = { title: "Nos services", to: "/nos-services" };
-const cabinets = { title: "Nos cabinets", to: "/nos-cabinets" };
-const contact = { title: "Nous contacter", to: "/contacts" };
-const references = { title: "Ils nous font confiance", to: "/references" };
 
 export const navigation = [
   { title: "Accueil", to: "/" },
-  about,
+  { title: "Qui sommes-nous", to: "/qui-sommes-nous" },
   {
-    ...services,
+    title: services.title,
     intro: "La holding accompagne les entreprises, les ONG et les institutions financières en Afrique de l’Ouest.",
-    action: "Explorer",
-    children: serviceLinks,
-    shortcuts: [cabinets, references, contact],
-  },
-  {
-    ...cabinets,
-    intro: "La Holding Experto-Syllams réunit six cabinets en Afrique de l’Ouest autour de l’audit, du conseil et de la formation.",
-    action: "Tous les cabinets",
-    children: firms,
-    shortcuts: [about, services, contact],
-  },
-  {
-    title: "Contacts", to: contact.to,
-    intro: "Une question sur nos services ou nos formations ? Échangez avec notre équipe à Conakry.",
-    action: contact.title,
     children: [
-      { title: "Email", detail: contactEmail, to: `mailto:${contactEmail}`, external: true },
-      { title: "WhatsApp", detail: contactPhones[0].label, to: `https://wa.me/${contactPhones[0].number.slice(1)}`, external: true },
-      { title: "Adresse", detail: "Almamya, Kaloum, Conakry", to: "/contacts#adresse" },
+      trainingLinks[0],
+      services,
+      { title: "Nos cabinets", to: "/nos-cabinets" },
+      otherEntities,
     ],
-    shortcutTitle: "Téléphone",
-    shortcuts: contactPhones.map(({ label, number }) => ({ title: label, to: `tel:${number}`, external: true })),
   },
   {
-    title: "Affiliations & partenaires", to: "/affiliations-partenaires",
-    intro: "Retrouvez nos références clients et nos affiliations professionnelles en Afrique et à l’international.",
+    title: "Contacts", to: "/contacts",
     children: [
-      { title: "Nous font confiance", to: references.to },
+      { title: "Email", to: `mailto:${contactEmail}`, external: true },
+      { title: "WhatsApp", to: `https://wa.me/${contactPhones[0].number.slice(1)}`, external: true },
+      { title: "Adresse", to: "/contacts#adresse" },
+    ],
+  },
+  {
+    title: "Affiliations & partenaires",
+    children: [
+      { title: "Nous font confiance", to: "/references" },
       { title: "Nationales", to: "/references/nationales" },
       { title: "Internationales", to: "/references/internationales" },
     ],
-    shortcuts: [about, cabinets, contact],
   },
 ];
+
+export function MenuTrigger({ item, expanded, controls, onToggle, onNavigate }) {
+  const arrow = <i className="fa fa-angle-down" aria-hidden="true" />;
+  return <>
+    {item.to && <Link to={item.to} onClick={onNavigate}>{item.title}</Link>}
+    {item.children && <button type="button" className={item.to ? "dropdown-btn" : "menu-toggle"}
+      aria-expanded={expanded} aria-controls={controls}
+      aria-label={item.to ? `${expanded ? "Fermer" : "Ouvrir"} le menu ${item.title}` : undefined}
+      onClick={onToggle}>
+      {item.to ? arrow : <>{item.title}<span className="dropdown-btn">{arrow}</span></>}
+    </button>}
+  </>;
+}
 
 export default function Navigation() {
   const { key } = useLocation();
@@ -65,7 +64,7 @@ export default function Navigation() {
   }
 
   function closeMenu() {
-    const toggle = root.current.querySelector('.offer-trigger > button[aria-expanded="true"]');
+    const toggle = root.current.querySelector('.dropdown > button[aria-expanded="true"]');
     if (root.current.contains(document.activeElement)) toggle?.focus({ preventScroll: true });
     open(null);
   }
@@ -74,11 +73,9 @@ export default function Navigation() {
     if (event.pointerType !== "mouse") return;
     clearTimeout(delay.current);
     const next = item.children ? item : null;
-    if (active && active !== next) {
-      // Allow the pointer to cross a neighbouring link on its way to the panel.
+    if (active !== next) {
+      // A click cancels the pending hover so it doesn't immediately close the menu.
       delay.current = setTimeout(() => setActive(next), 120);
-    } else {
-      setActive(next);
     }
   }
 
@@ -115,18 +112,14 @@ export default function Navigation() {
     {navigation.map((item, index) => {
       const expanded = active === item;
       const id = prefix + index;
-      return <li key={item.to} className={item.children ? "dropdown offer-trigger" : undefined}
+      return <li key={item.title} className={item.children ? "dropdown" : undefined}
         onPointerEnter={event => enter(event, item)} onPointerLeave={leave}
         onBlur={event => {
           if (expanded && !event.currentTarget.contains(event.relatedTarget)) open(null);
         }}>
-        <Link to={item.to}>{item.title}</Link>
-        {item.children && <>
-          <button type="button" aria-expanded={expanded} aria-controls={expanded ? id : undefined}
-            aria-label={`${expanded ? "Fermer" : "Ouvrir"} le menu ${item.title}`}
-            onClick={() => open(expanded ? null : item)}><i className="fa fa-angle-down" aria-hidden="true" /></button>
-          {expanded && <OfferMenu item={item} id={id} onClose={closeMenu} />}
-        </>}
+        <MenuTrigger item={item} expanded={expanded} controls={expanded ? id : undefined}
+          onToggle={() => open(expanded ? null : item)} />
+        {expanded && <OfferMenu id={id} menu={item} onClose={closeMenu} />}
       </li>;
     })}
   </ul>;
