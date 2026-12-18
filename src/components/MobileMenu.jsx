@@ -11,7 +11,7 @@ function MobileItem({ item, closeMenu }) {
     {item.children &&
       <div id={submenuId} className={`mobile-submenu-reveal${open ? " is-open" : ""}`} inert={!open} aria-hidden={!open}>
         <div className="mobile-submenu-inner">
-          <OfferMenu className="sub-menu" menu={item} onNavigate={closeMenu} />
+          <OfferMenu className="sub-menu" items={item.children} onNavigate={closeMenu} />
         </div>
       </div>}
   </li>;

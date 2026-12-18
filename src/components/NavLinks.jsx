@@ -12,7 +12,6 @@ export const navigation = [
   { title: "Qui sommes-nous", to: "/qui-sommes-nous" },
   {
     title: services.title,
-    intro: "La holding accompagne les entreprises, les ONG et les institutions financières en Afrique de l’Ouest.",
     children: [
       trainingLinks[0],
       services,
@@ -119,7 +118,7 @@ export default function Navigation() {
         }}>
         <MenuTrigger item={item} expanded={expanded} controls={expanded ? id : undefined}
           onToggle={() => open(expanded ? null : item)} />
-        {expanded && <OfferMenu id={id} menu={item} onClose={closeMenu} />}
+        {expanded && <OfferMenu id={id} items={item.children} />}
       </li>;
     })}
   </ul>;

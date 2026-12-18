@@ -9,39 +9,6 @@
 }
 .header-style-one .menu-toggle[aria-expanded="true"] i { transform: rotate(180deg); }
 
-.header-style-one .offer-menu {
-  background: #fff;
-  color: #081f4c;
-  font: 500 1.05rem/1.65 var(--text-font);
-  text-align: left;
-}
-.offer-intro strong {
-  display: block;
-  color: inherit;
-  font-size: 2.05rem;
-  font-weight: 750;
-  letter-spacing: -.04em;
-  line-height: 1.3;
-  margin-bottom: 16px;
-}
-.offer-intro p { font: inherit; color: #42516b; margin: 0; }
-.offer-choices { margin: 0; padding: 0; }
-.header-style-one .navigation .offer-choices > li { border: 0; }
-.header-style-one .navigation .offer-choices > li > a {
-  display: block;
-  padding: 10px 0;
-  color: var(--headings-color);
-  font-size: 1.2rem;
-  line-height: 1.5;
-  text-decoration: none;
-}
-.header-style-one .navigation .offer-choices > li > a:is(:hover,:focus-visible),
-.offer-menu .offer-collapse:hover { color: #0046cf; }
-.header-style-one .navigation .offer-menu :is(a,button):focus-visible {
-  outline: 2px solid #0050ec !important;
-  outline-offset: 2px;
-}
-
 @media (min-width: 1200px) {
   .header-style-one .main-menu .navigation { gap: clamp(10px, 1vw, 16px); }
   .header-style-one .main-menu .navigation > li > :is(a,.menu-toggle) { font-size: clamp(14px, 1.16vw, 17px); }
@@ -59,49 +26,6 @@
   .main-menu .dropdown > button.dropdown-btn { background: transparent; padding: 0; }
   .main-menu .dropdown > button:focus-visible { outline: 2px solid #0050ec !important; }
   .main-menu .dropdown > button[aria-expanded="true"] + ul { display: block; opacity: 1; visibility: visible; }
-
-  /* Anchor the services panel to the full header. Compact lists stay under their own trigger. */
-  .header-style-one :is(.main-box,.sticky-header) :is(.nav-outer,.main-menu,.navbar-collapse,.main-menu .navigation):has(.offer-menu),
-  .header-style-one .main-menu .navigation > li.dropdown:has(> .offer-menu) { position: static; }
-  .main-menu .offer-menu {
-    --close-size: 44px;
-    position: absolute;
-    inset: 100% 0 auto;
-    z-index: 110;
-    border-top: 1px solid #e6ebf2;
-    box-shadow: 0 15px 24px #071d441a;
-  }
-  /* Keep the panel open while crossing the header padding. */
-  .main-menu .offer-menu::before {
-    content: "";
-    position: absolute;
-    inset: auto 0 100%;
-    height: 36px;
-  }
-  .sticky-header .offer-menu::before { height: 21px; }
-  .offer-columns {
-    display: grid;
-    grid-template-columns: 1.6fr 1fr;
-    gap: clamp(72px, 9vw, 144px);
-    width: min(84%, 900px);
-    margin: auto;
-    padding: clamp(22px, 3.5vh, 40px) 5px 4px;
-    max-height: calc(100dvh - 102px - var(--close-size));
-    overflow-y: auto;
-    overscroll-behavior: contain;
-  }
-  .sticky-header .offer-columns { max-height: calc(100dvh - 72px - var(--close-size)); }
-  .offer-intro p { max-width: 20.5rem; }
-  .offer-menu .offer-collapse {
-    display: grid;
-    place-items: center;
-    width: var(--close-size);
-    height: var(--close-size);
-    margin: 0 auto;
-    border: 0;
-    background: transparent;
-    color: inherit;
-  }
 }
 
 .mobile-menu .navigation .menu-toggle {
@@ -112,7 +36,3 @@
   line-height: 1.5;
   text-align: left;
 }
-
-.mobile-menu .offer-menu { padding: 18px 24px 10px; }
-.mobile-menu .offer-intro { margin-bottom: 8px; }
-.mobile-menu .offer-intro strong { display: none; }
